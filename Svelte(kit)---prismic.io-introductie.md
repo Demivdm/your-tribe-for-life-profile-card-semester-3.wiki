@@ -10,10 +10,14 @@ Sveltekit kan gezien worden als de achterkant van Svelte. Sveltekit houdt zich b
 
 Prismic is een CMS. CMS staat voor content management system. Dit houdt in dat de content manager in prismic content kan toevoegen. Door prismic aan je website te koppelen komt de informatie uit prismic direct op de gemaakte pagina te staan. Een voordeel van Prismic (en eigenlijk elke cms) is dat het makkelijk te gebruiken is voor mensen die geen verstand hebben van code. Wanneer een ontwikkelaar het bestand heeft opgezet is het simpel voor iemand zonder code kennis om nog steeds de content te managen.
 
-Met de slice-machine kan je templates maken voor het invullen van de content
+Een repository in Prismic is een (kleine) database waar jouw content in komt te staan.
+Met de slice-machine kan je templates maken voor het invullen van de content. In Prismic kan je nieuwe slices maken en de content hier invullen. Slices zijn de individuele blokken met content op een pagina. De slice-machine veranderd de ingevulde content naar json en javascript voor de website. Daarnaast heeft slice-machine de functie om mock data te genereren. Wanneer er een slice is gemaakt kan de content manager deze toevoegen (of verwijderen) van de site. Deze slices worden via de API aan de website toegevoegd.
 
-## Hoe prismis met svelte werkt
+"custom types" zijn standaard modellen voor je content.custom types zijn ook de herhalende elementen op een website zoals bijvoorbeeld de titel. 
+
+## Hoe prismic met Svelte werkt
 
 ## Bronnen
 https://www.youtube.com/watch?v=mDQy0NsBrwg
 https://prismic.io/blog/svelte-sveltekit-tutorial
+https://prismic-docs-v3-git-aa-codespan-labels-as-code-prismic.vercel.app/docs/slice-machine
