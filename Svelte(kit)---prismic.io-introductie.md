@@ -17,6 +17,8 @@ Met de slice-machine kan je templates maken voor het invullen van de content. In
 
 ## Hoe prismic met Svelte werkt
 
+Content wordt gecreëerd in Prismic. Vervolgens wordt het via de API naar de Svelte omgeving gestuurd. SvelteKit regelt hierbij de afhandeling van de data. 
+
 ## Bronnen
 https://www.youtube.com/watch?v=mDQy0NsBrwg
 https://prismic.io/blog/svelte-sveltekit-tutorial
